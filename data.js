@@ -553,6 +553,28 @@ const offers = [
 
     /* NABIDKA */
     
+        /* MIKULÁŠSKÉ BRUSLENÍ – ZIMÁK */
+    {
+        id: "bystrice-nabidka-mikulasske-brusleni-1",
+        category: "nabidka",
+        pinned: true,
+        tag: "akce",
+        title: "Mikulášské bruslení",
+        description: "",
+        details: [],
+        image: "images/bystrice-nabidka-mikulasske-brusleni-1.jpg",
+        template: "",
+        link: "https://www.zimakbystrice.cz/",
+        location: {
+            city: "Bystřice nad Pernštejnem",
+            venue: "Zimní stadion",
+            address: ""
+        },
+        audience: ["deti", "dospeli"],
+        publishedFrom: "2026-11-30",
+        expiresAt: "2026-12-05"
+    },
+
     /* VÁNOČNÍ ANIMAL FLOW JAM */
     {
         id: "bystrice-nabidka-animal-flow-1",
