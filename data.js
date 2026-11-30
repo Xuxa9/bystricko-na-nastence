@@ -550,6 +550,31 @@ const offers = [
         expiresAt: "2027-06-30"
     },
 
+        /* VEŘEJNÉ BRUSLENÍ – ZIMÁK */
+    {
+        id: "bystrice-pohyb-verejne-brusleni-1",
+        category: "pohyb",
+        title: "Veřejné bruslení",
+        description: "Bruslení pro veřejnost na zimním stadionu.",
+        details: [
+            "Každou neděli 14:15–15:30.",
+            "Mimořádné termíny a ceník na webu.",
+            "Půjčovna bruslí."
+        ],
+        image: "",
+        template: "pohyb",
+        link: "https://www.zimakbystrice.cz/#brusleni",
+        location: {
+            city: "Bystřice nad Pernštejnem",
+            venue: "Zimní stadion",
+            address: "Nový dvůr 1489"
+        },
+        audience: ["deti", "dospeli"],
+        publishedFrom: "2026-11-30",
+        expiresAt: "2027-03-31"
+    },
+
+
 
     /* NABIDKA */
     
