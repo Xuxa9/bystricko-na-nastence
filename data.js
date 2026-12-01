@@ -678,7 +678,7 @@ const offers = [
         id: "bystrice-nabidka-sagras-1",
         category: "nabidka",
         tag: "produkty",
-        title: "Moštárna Sagras",
+        title: "Sagras – mošty a místní výrobky",
         description: "",
         details: [],
         image: "images/bystrice-nabidka-sagras-1.jpg",
