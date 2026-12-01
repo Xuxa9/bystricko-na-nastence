@@ -571,7 +571,7 @@ const offers = [
         },
         audience: ["deti", "dospeli"],
         publishedFrom: "2026-11-30",
-        expiresAt: "2027-03-31"
+        expiresAt: "2027-06-30"
     },
 
 
@@ -670,6 +670,27 @@ const offers = [
         },
         audience: ["deti"],
         publishedFrom: "2026-11-14",
+        expiresAt: "2027-06-30"
+    },
+
+        /*SAGRAS */
+    {
+        id: "bystrice-nabidka-sagras-1",
+        category: "nabidka",
+        tag: "produkty",
+        title: "Moštárna Sagras",
+        description: "",
+        details: [],
+        image: "images/bystrice-nabidka-sagras-1.jpg",
+        template: "",
+        link: "https://www.sagras.cz/",
+        location: {
+            city: "Bystřice nad Pernštejnem",
+            venue: "",
+            address: ""
+        },
+        audience: ["dospeli"],
+        publishedFrom: "2026-12-01",
         expiresAt: "2027-06-30"
     },
 
