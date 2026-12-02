@@ -74,7 +74,7 @@ const offers = [
         {
         id: "bystrice-pohyb-atletika-1",
         category: "pohyb",
-        title: "Atletika – SK Bystřice",
+        title: "Atletický oddíl – SK Bystřice",
         description: "Atletická přípravka pro děti.",
         details: [
             "Pro děti 6 let.",
@@ -644,9 +644,31 @@ const offers = [
             address: ""
         },
         audience: ["dospeli"],
-        publishedFrom: "2026-11-12",
-        expiresAt: "2026-12-31"
+        publishedFrom: "2026-12-17",
+        expiresAt: "2027-12-31"
     },
+        /* KVÍZ HARENDA – POHÁDKOVÝ SPECIÁL */
+    {
+        id: "bystrice-nabidka-kviz-2",
+        category: "nabidka",
+        pinned: true,
+        tag: "akce",
+        title: "Hospodský kvíz – pohádkový speciál",
+        description: "",
+        details: [],
+        image: "images/bystrice-nabidka-kviz-2.jpg",
+        template: "",
+        link: "https://www.facebook.com/groups/kvizharenda/",
+        location: {
+            city: "Bystřice nad Pernštejnem",
+            venue: "Harenda",
+            address: ""
+        },
+        audience: ["dospeli"],
+        publishedFrom: "2026-12-02",
+        expiresAt: "2026-12-16"
+    },
+
 
       /* CENTRUM KOPRETINA */
     {
