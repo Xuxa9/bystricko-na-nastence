@@ -225,6 +225,28 @@ const offers = [
         expiresAt: "2027-06-30"
     },
 
+    /* MLADÍ HASIČI SDH */
+    {
+        id: "bystrice-pohyb-hasici-1",
+        category: "pohyb",
+        title: "Hasíci Bystřice nad Pernštejnem",
+        description: "Kroužek Hasíci při SDH Bystřice n.P. je dětský kolektiv dívek a chlapců ",
+        details: [
+            "Pro děti od 4 do 17 let.",
+            "Více na facebooku."
+        ],
+        image: "",
+        template: "pohyb",
+        link: "https://www.facebook.com/people/Has%C3%ADci-Byst%C5%99ice-nad-Pern%C5%A1tejnem/100087589149832/",
+        location: {
+            city: "Bystřice nad Pernštejnem",
+            venue: "",
+            address: ""
+        },
+        audience: ["deti"],
+        publishedFrom: "2026-12-11",
+        expiresAt: "2027-06-30"
+    },
 
     {
         id: "bystrice-pohyb-hokej-1",
@@ -485,6 +507,30 @@ const offers = [
         expiresAt: "2027-06-30"
     },
 
+    /* KAPAP */
+    {
+        id: "bystrice-pohyb-sebeobrana-1",
+        category: "pohyb",
+        title: "Sebeobrana – KAPAP",
+        description: "Tréninky sebeobrany pro děti i dospělé.",
+        details: [
+            "Děti ve věku 4–7 a 8–13 let.",
+            "Mládež od 14 let a dospělí.",
+            "Rozvrh a registrace na webu."
+        ],
+        image: "",
+        template: "pohyb",
+        link: "https://www.kapap-czech.cz/?page_id=3320",
+        location: {
+            city: "Bystřice nad Pernštejnem",
+            venue: "Orlovna",
+            address: "Dr. Veselého 358"
+        },
+        audience: ["deti", "dospeli"],
+        publishedFrom: "2026-12-11",
+        expiresAt: "2027-06-30"
+    },
+
      /* FIT KLOKAN */
     {
         id: "bystrice-pohyb-jumping-1",
@@ -574,6 +620,29 @@ const offers = [
         expiresAt: "2027-06-30"
     },
 
+    /* ZUŠ BYSTŘICE */
+    {
+        id: "bystrice-pohyb-zus-1",
+        category: "pohyb",
+        title: "ZUŠ Bystřice nad Pernštejnem",
+        description: "Základní umělecká škola pro děti a mládež.",
+        details: [
+            "Hudba, tanec, výtvarka a divadlo.",
+            "Přípravné studium od 5 let.",
+            "Rozvrhy a přihlášky na webu školy."
+        ],
+        image: "",
+        template: "pohyb",
+        link: "https://www.zusbnp.cz/",
+        location: {
+            city: "Bystřice nad Pernštejnem",
+            venue: "ZUŠ",
+            address: "Nádražní 1300"
+        },
+        audience: ["deti"],
+        publishedFrom: "2026-12-11",
+        expiresAt: "2027-06-30"
+    },
 
 
     /* NABIDKA */
