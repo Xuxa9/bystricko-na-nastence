@@ -427,7 +427,8 @@ const offers = [
         title: "Posilovna a sálové lekce Sokol",
         description: "Posilovna a skupinové lekce TJ Sokol Bystřice nad Pernštejnem.",
         details: [
-            "Lekce se rezervují online."
+            "Kruháč, spinning, joga...",
+            "Rozvrh lekcí a rezervace na webu."
         ],
         image: "",
         template: "pohyb",
@@ -647,6 +648,28 @@ const offers = [
 
     /* NABIDKA */
     
+            /* VEŘEJNÉ BRUSLENÍ O SVÁTCÍCH – ZIMÁK */
+    {
+        id: "bystrice-nabidka-verejne-brusleni-1",
+        category: "nabidka",
+        pinned: true,
+        tag: "akce",
+        title: "Veřejné bruslení o svátcích",
+        description: "",
+        details: [],
+        image: "images/bystrice-nabidka-verejne-brusleni-1.jpg",
+        template: "",
+        link: "https://www.zimakbystrice.cz/#brusleni",
+        location: {
+            city: "Bystřice nad Pernštejnem",
+            venue: "Zimní stadion",
+            address: "Nový dvůr 1489"
+        },
+        audience: ["deti", "dospeli"],
+        publishedFrom: "2026-12-16",
+        expiresAt: "2027-01-03"
+    },
+
         /* KVÍZ HARENDA */
     {
         id: "bystrice-nabidka-kviz-1",
